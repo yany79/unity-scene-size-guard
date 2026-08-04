@@ -1,0 +1,12 @@
+# Hooks and scripts must reach macOS and Linux with LF line endings whatever the
+# contributor's core.autocrlf happens to be. A CRLF hook does not execute at all.
+#
+# The three rules overlap on purpose; do not "tidy" them into one. hooks/** covers
+# a hook whatever it is named -- pre-commit has no extension, and a pre-push added
+# later would need the same protection -- while *.sh and *.py cover the scripts
+# wherever they sit, including install.py and scene_size_audit.py at the root.
+hooks/**  text eol=lf
+*.sh      text eol=lf
+*.py      text eol=lf
+
+*.md      text

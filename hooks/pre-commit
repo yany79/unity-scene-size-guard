@@ -1,0 +1,4 @@
+#!/bin/sh
+advisory="$(dirname "$0")/scene-size-advisory.sh"
+[ -r "$advisory" ] && . "$advisory"
+exit 0
